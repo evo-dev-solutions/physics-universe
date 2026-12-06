@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PhysicsUniverse — a physics lab in the browser</title>
+    <meta
+      name="description"
+      content="An interactive physics laboratory in the browser: projectiles, pendulums, springs and collisions with measured energy and momentum. Open source."
+    />
+    <meta property="og:title" content="PhysicsUniverse" />
+    <meta property="og:description" content="Launch, swing, bounce and measure: a physics lab in your browser." />
+    <meta property="og:image" content="social-card.jpg" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <header class="top">
+      <div>
+        <h1 data-i18n="title">PhysicsUniverse</h1>
+        <p class="tagline" data-i18n="tagline"></p>
+      </div>
+      <button id="lang" type="button" class="lang" data-i18n="langSwitch" data-i18n-attr="aria-label:langLabel"></button>
+    </header>
+    <p class="notice" role="note" data-i18n="notice"></p>
+
+    <main id="main">
+      <nav id="tabs" class="tabs" role="tablist" data-i18n-attr="aria-label:experiments"></nav>
+      <p id="explain" class="help"></p>
+      <div class="lab">
+        <section class="card" aria-labelledby="s-stage">
+          <h2 id="s-stage" data-i18n="stage"></h2>
+          <canvas id="stage" role="img" data-i18n-attr="aria-label:stage"></canvas>
+          <div class="actions">
+            <button id="play" type="button" class="primary" data-i18n="play"></button>
+            <button id="step" type="button" data-i18n="step"></button>
+            <button id="reset" type="button" data-i18n="reset"></button>
+            <label
+              ><span data-i18n="speedLabel"></span>
+              <select id="speed">
+                <option value="0.25">×0.25</option>
+                <option value="0.5">×0.5</option>
+                <option value="1" selected>×1</option>
+                <option value="2">×2</option>
+              </select></label
+            >
+            <span id="state" class="muted" role="status" aria-live="polite"></span>
+          </div>
+        </section>
+        <div class="side">
+          <section class="card" aria-labelledby="s-controls">
+            <h2 id="s-controls" data-i18n="controls"></h2>
+            <div id="params" class="params"></div>
+          </section>
+          <section class="card" aria-labelledby="s-measures">
+            <h2 id="s-measures" data-i18n="measures"></h2>
+            <dl id="readouts" class="readouts"></dl>
+          </section>
+        </div>
+      </div>
+      <section class="card" aria-labelledby="s-energy">
+        <h2 id="s-energy" data-i18n="energy"></h2>
+        <p class="help" data-i18n="energyHelp"></p>
+        <canvas id="plot" role="img" data-i18n-attr="aria-label:energy"></canvas>
+      </section>
+    </main>
+
+    <dialog id="onboard" aria-labelledby="onboard-title">
+      <h2 id="onboard-title" data-i18n="onboardTitle"></h2>
+      <p data-i18n="onboardBody"></p>
+      <form method="dialog"><button type="submit" class="primary" data-i18n="onboardClose"></button></form>
+    </dialog>
+
+    <footer class="foot">
+      <p>MIT · <a href="https://github.com/evo-dev-solutions/physics-universe">GitHub</a> · Evo Dev Solutions</p>
+    </footer>
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
