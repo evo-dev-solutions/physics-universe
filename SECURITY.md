@@ -7,7 +7,7 @@ PhysicsUniverse is a static page. It makes no network requests after load, store
 ## Measures in place
 
 - All text is written with `textContent`; no HTML is built from user input or from the URL.
-- `_headers` (also `netlify.toml`) sets a Content-Security-Policy that allows scripts and styles from the same origin only and forbids objects and framing.
+- `_headers` sets a Content-Security-Policy that allows scripts and styles from the same origin only and forbids objects and framing.
 - Dependencies are build-time only. `npm audit --omit=dev` runs in CI.
 
 ## Reporting a problem
