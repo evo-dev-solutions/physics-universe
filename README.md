@@ -9,7 +9,7 @@
 
 > The models are deliberately simple: point masses, no air unless you add drag, no friction unless you add damping. Measured values are compared with the formulas that describe those models.
 
-Live demo: <https://evo-dev-solutions.netlify.app/physics-universe/> (English by default, French via the **FR** button or `?lang=fr`).
+Live demo: <https://evo-dev-solutions.github.io/physics-universe/> (English by default, French via the **FR** button or `?lang=fr`).
 
 ![PhysicsUniverse in English](docs/screenshots/desktop.png)
 

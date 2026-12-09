@@ -8,11 +8,11 @@ PhysicsUniverse: a physics lab in your browser. Launch a projectile, swing a pen
 
 ## Short post (English)
 
-I built PhysicsUniverse, an open-source physics lab that runs in the browser. Four experiments with real integration (RK4), live energy and momentum, and measured periods compared with the formulas. Live: https://evo-dev-solutions.netlify.app/physics-universe/ Code: https://github.com/evo-dev-solutions/physics-universe
+I built PhysicsUniverse, an open-source physics lab that runs in the browser. Four experiments with real integration (RK4), live energy and momentum, and measured periods compared with the formulas. Live: https://evo-dev-solutions.github.io/physics-universe/ Code: https://github.com/evo-dev-solutions/physics-universe
 
 ## Short post (French)
 
-J'ai publié PhysicsUniverse, un labo de physique open source dans le navigateur : projectile, pendule, ressort et collisions, avec intégration RK4, énergie et quantité de mouvement en direct, et des périodes mesurées comparées aux formules. En ligne : https://evo-dev-solutions.netlify.app/physics-universe/ Code : https://github.com/evo-dev-solutions/physics-universe
+J'ai publié PhysicsUniverse, un labo de physique open source dans le navigateur : projectile, pendule, ressort et collisions, avec intégration RK4, énergie et quantité de mouvement en direct, et des périodes mesurées comparées aux formules. En ligne : https://evo-dev-solutions.github.io/physics-universe/ Code : https://github.com/evo-dev-solutions/physics-universe
 
 ## Talking points
 
